@@ -67,15 +67,3 @@ __ROS_PORT=11311
 export ROS_MASTER_URI=http://${__ROS_MASTER_IP}:${__ROS_PORT}/
 export ROS_IP=${__ROS_IP}
 ```
-
-# lauch APM
-```bash
-_IP=`getent hosts Bo-Yoga.local | awk '{ print $1 }'`
-echo ${_IP}
-sudo ArduRover -A udp:${_IP}:14550 -C /dev/ttyUSB0
-```
-
-#launch PX4 
-```
-sudo ./build_posix_rpi_native/src/firmware/posix/px4 ./posix-configs/rpi/px4.config
-```
